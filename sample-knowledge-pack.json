@@ -1,0 +1,42 @@
+{
+  "topic": "한국 AI 안전 규제 동향",
+  "run_id": "run_demo1234",
+  "generated_at": "2026-01-01T00:00:00.000Z",
+  "language": "ko",
+  "sources": [
+    {
+      "source_id": "src_1",
+      "title": "AI policy update",
+      "url": "https://news.example.com/ai-policy",
+      "domain": "example.com",
+      "published_date": null,
+      "score": 0.91,
+      "snippet": "정부는 2025년까지 AI 안전 가이드라인 의무화를 추진한다고 발표했다."
+    }
+  ],
+  "fact_items": [
+    {
+      "fact_id": "fact_1",
+      "statement": "정부는 2025년까지 AI 안전 가이드라인 의무화를 추진한다고 발표했다",
+      "label": "SUPPORTED",
+      "confidence": 0.88,
+      "citations": [
+        {"source_id": "src_1", "excerpt": "정부는 2025년까지", "anchor": "정부는 2025년까지", "span": [0, 12]}
+      ],
+      "notes": null
+    }
+  ],
+  "followup_queries": [],
+  "open_questions": [],
+  "summary": "1. 정부는 2025년까지 AI 안전 가이드라인 의무화를 추진한다고 발표했다",
+  "metrics": {
+    "num_sources": 1,
+    "num_facts": 1,
+    "elapsed_ms": 1200,
+    "openai_calls": 4,
+    "tavily_calls": 1,
+    "token_usage": {"input": 1650, "output": 920},
+    "cost_estimate_usd": 0.00514
+  },
+  "errors": []
+}
